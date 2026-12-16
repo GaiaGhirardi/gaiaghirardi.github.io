@@ -88,8 +88,8 @@
       links:
         - label: paper
           url: https://doi.org/10.1215/00703370-11968557
-        - label: replication
-          url: https://github.com/GaiaGhirardi/parents_separation_genes
+#        - label: replication
+#          url: https://github.com/GaiaGhirardi/parents_separation_genes
 
     - title: "Center-based ECEC closes gaps, others may widen them: A decomposition of how different childcare arrangements shape early educational inequality"
       authors:
@@ -99,8 +99,8 @@
       links:
         - label: paper
           url: https://journals.sagepub.com/doi/10.1177/00016993251389750
-        - label: replication
-          url: https://github.com/GaiaGhirardi/ECEC_decomposition
+#        - label: replication
+#          url: https://github.com/GaiaGhirardi/ECEC_decomposition
 
     - title: "Compensating or boosting genetic propensities? Gene-family socioeconomic status interactions by educational outcome selectivity"
       authors:
@@ -124,8 +124,8 @@
           url: https://www.sciencedirect.com/science/article/pii/S0276562424000738
         - label: pre-registration
           url: https://archive.org/details/osf-registrations-g68x9-v1
-        - label: replication
-          url: https://github.com/GaiaGhirardi/NTR_GxE
+#        - label: replication
+#          url: https://github.com/GaiaGhirardi/NTR_GxE
 
     - title: "Is early formal childcare an equalizer? How attending childcare and education centres affects children's cognitive and socio-emotional skills in Germany"
       authors:
@@ -137,8 +137,8 @@
       links:
         - label: paper
           url: https://doi.org/10.1093/esr/jcac048
-        - label: replication
-          url: https://github.com/GaiaGhirardi/ECEC
+#        - label: replication
+#          url: https://github.com/GaiaGhirardi/ECEC
 
 - group: Book chapters
   page: publications
