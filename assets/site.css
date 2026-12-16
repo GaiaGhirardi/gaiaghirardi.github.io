@@ -257,7 +257,7 @@ a {
    than the text, centered (added after the page was widened to 1000px) */
 .bio figure img,
 .bio .wide-photo {
-  max-width: 680px;
+  max-width: 480px;                /* was 680px */
   margin-left: auto;
   margin-right: auto;
 }
