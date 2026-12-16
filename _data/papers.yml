@@ -25,15 +25,6 @@
 - group: Work in progress
   page: work-in-progress
   papers:
-    - title: "Social media use, genotype and adolescent mental health: A social push pattern among girls"
-      authors:
-        - G. Ghirardi
-        - A. Ferrara
-      status: R&R
-      links:
-        - label: working paper
-          url: https://doi.org/10.31235/osf.io/g42he_v1
-
     - title: "Family income volatility and children's education by income level and genotype"
       authors:
         - G. Ghirardi
@@ -72,6 +63,15 @@
 - group: Peer-reviewed articles
   page: publications
   papers:
+    - title: "Social media use, genotype, and gender differences in adolescent mental health"
+      authors:
+        - G. Ghirardi
+        - A. Ferrara
+      status: Scientific Reports (2026)
+      links:
+        - label: paper
+          url: https://www.nature.com/articles/s41598-026-84605-w
+
     - title: "The development of body mass index from adolescence to adulthood: A genotype-family socioeconomic status interaction study"
       authors:
         - G. Ghirardi
