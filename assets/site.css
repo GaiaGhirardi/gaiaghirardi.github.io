@@ -253,6 +253,15 @@ a {
   text-align: center;
 }
 
+/* Homepage only: the illustration and the bike road a bit smaller
+   than the text, centered (added after the page was widened to 1000px) */
+.bio figure img,
+.bio .wide-photo {
+  max-width: 680px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
 /* Papers, numbered 1, 2, 3… across all groups */
 .research { counter-reset: paper; }
 .research .paper + .group-title { margin-top: 2.2rem; }
