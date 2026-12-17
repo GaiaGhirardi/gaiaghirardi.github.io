@@ -25,10 +25,11 @@
 - group: Work in progress
   page: work-in-progress
   papers:
-    - title: "Family income volatility and children's education by income level and genotype"
+    - title: "Unable to Compensate, Unable to Boost? Family Income Volatility, Genotype, and Children's Education"
       authors:
         - G. Ghirardi
         - F. Gioachin
+      status: Under review
       links:
         - label: working paper
           url: https://osf.io/preprints/socarxiv/rbh74_v1
